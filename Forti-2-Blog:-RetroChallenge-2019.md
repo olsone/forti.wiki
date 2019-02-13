@@ -6,16 +6,19 @@ FORTI was a sound card for the TI-99/4A, brought to market by Leon Weiss in 1984
 
 FORTI-2 will recreate a FORTI peripheral with an FPGA software synthesizer, still based on a SN76489 interface for compatibility, but using wavetables. It will support at least 12 voices. The software will still be in TI FORTH but many improvements are planned. The synthesizer setup will persist and be usable/configurable from other TI-99/4A software.
 
-## Blog entries for RetroChallenge 2019. Ideas:
+## Blog entries for RetroChallenge 2019.
 
-[Mar 1. Why FORTI-2?]
+
+### Upcoming Topics
+
+[Mar 1. Why FORTI-2?](https://github.com/olsone/forti/wiki/Why-FORTI-2)
 What's so neat about it? Play some 1984 music. Need youtube channel to go with it.
 
 [Mar 2. The Hardware Platform](https://github.com/olsone/forti/wiki/The-hardware-platform)
+FORTI-2 is built on my IceTea project, which uses BlackIceII FPGA and my interface board SweetTea.
 
 
-
-Mar 3. Somewhere. History from 1984.
+Mar 3. History of FORTI card from 1984.
 
 Design. Design decisions from the past.
 
