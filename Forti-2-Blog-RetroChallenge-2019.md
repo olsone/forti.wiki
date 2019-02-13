@@ -2,9 +2,9 @@
 
 ## What is FORTI?
 
-FORTI was a sound card for the TI-99/4A, brought to market by Leon Weiss in 1984. It adds 4 SN76489 chips to the TI-99/4A's one, providing 12 voices. The software was written in TI FORTH and was an interesting text-based composing system.
+FORTI was a sound card for the TI-99/4A, brought to market by Leon Weiss in 1984. It adds 4 SN76489 chips to the TI-99/4A's one, providing 12 voices. The software was written in TI FORTH, and had an interesting text-based music compiling language that made good use of the FORTH language. It used ADSR volume envelopes to create timbres, and used the periodic noise for bass notes and white noise for percussion.
 
-FORTI-2 will recreate a FORTI peripheral with an FPGA software synthesizer, still based on a SN76489 interface for compatibility, but using wavetables. It will support at least 12 voices. The software will still be in TI FORTH but many improvements are planned. The synthesizer setup will persist and be usable/configurable from other TI-99/4A software.
+FORTI-2 will recreate a FORTI peripheral with an FPGA software synthesizer, using the SN76489 interface for compatibility, but playing sounds from wavetables. It will support at least 12 voices. The software will implement the language in the FORTI user manual, plus many improvements. The synthesizer setup will persist and be usable/configurable from other TI-99/4A software.
 
 ## Blog entries for RetroChallenge 2019.
 
