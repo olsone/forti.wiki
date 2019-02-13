@@ -8,9 +8,14 @@ FORTI-2 will recreate a FORTI peripheral with an FPGA software synthesizer, stil
 
 ## Blog entries for RetroChallenge 2019. Ideas:
 
-Mar 1. Motivation. What's so neat about it? Play some 1984 music. Need youtube channel to go with it.
+[Mar 1. Why FORTI-2?]
+What's so neat about it? Play some 1984 music. Need youtube channel to go with it.
 
-Somewhere. History from 1984.
+[Mar 2. The Hardware Platform](https://github.com/olsone/forti/wiki/The-hardware-platform)
+
+
+
+Mar 3. Somewhere. History from 1984.
 
 Design. Design decisions from the past.
 
